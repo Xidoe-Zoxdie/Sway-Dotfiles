@@ -11,8 +11,9 @@ i have Used configs from others
 - waybar
 - fuzzel
 
-# I M NOT GOING TO GIVE GUYZ THE EXTRA SCPRITS OR CONFIG OF OTHER I WILL LINK THEM(SPOILERS I M GOING GIVE IT)
+# I M NOT GOING TO GIVE GUYZ THE EXTRA SCPRITS OR CONFIG OF OTHER I WILL LINK THEM
 . wallpaper picker
 https://github.com/youngcoder45/fuzz-wall
+
 . Nvim theme
 https://github.com/radleylewis/nvim-lite/tree/pluginless
